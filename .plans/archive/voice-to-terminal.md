@@ -98,7 +98,7 @@ Simple Python app using:
 ## Testing Notes
 **Run the app**:
 ```bash
-source "/Users/nealdesai/Library/Mobile Documents/com~apple~CloudDocs/Documents/CSProjects/voice-terminal/venv/bin/activate" && python "/Users/nealdesai/Library/Mobile Documents/com~apple~CloudDocs/Documents/CSProjects/voice-terminal/voice_terminal.py"
+source "./venv/bin/activate" && python "./voice_terminal.py"
 ```
 
 **Permissions needed**:

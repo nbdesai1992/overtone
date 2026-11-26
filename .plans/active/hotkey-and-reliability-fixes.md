@@ -62,7 +62,7 @@ pynput quirks handled:
 **Done**:
 - Root cause: OpenAI account out of credits (429). The error notification never showed (notifications don't appear for this Python), so it looked silent
 - Made transcription endpoint configurable, generically: `TRANSCRIBE_API_KEY` / `TRANSCRIBE_BASE_URL` / `TRANSCRIBE_MODEL`, plus `API_USER` (sent as `user` on every request, for proxy attribution)
-- Scale setup lives only in the gitignored `.env`: LiteLLM proxy from toolbox, `groq/whisper-large-v3-turbo` (0.4s vs 1.5s for whisper-1)
+- The proxy setup lives only in the gitignored `.env`: an OpenAI-compatible LiteLLM proxy, `groq/whisper-large-v3-turbo` (0.4s vs 1.5s for whisper-1)
 - Findings: the LiteLLM proxy ignores the `x-litellm-project-id` header on audio uploads, but accepts `user=<project id>`; it returns JSON even for `response_format="text"`, so we read `.text` from the default JSON response
 - Verified end to end: real app code transcribes a `say`-generated clip through the proxy
 

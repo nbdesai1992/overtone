@@ -6,6 +6,8 @@ Claude Code now has a built-in `/voice`. Overtone works in whichever window has 
 
 Perfect for terminals, VS Code, Slack, or anywhere you want voice input.
 
+How it works and why it is built this way is written up at [nealdes.ai/articles/overtone](https://nealdes.ai/articles/overtone).
+
 ## Quick Start
 
 ```bash
