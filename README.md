@@ -183,3 +183,7 @@ rm -rf overtone
 ```
 
 Optionally revoke permissions in System Settings > Privacy & Security.
+
+## License
+
+MIT. See [`LICENSE`](LICENSE).
